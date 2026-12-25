@@ -50,9 +50,9 @@
 <p align="center">
   <a href="https://gitcity.natrajx.in/Piwriw">
     <img
-      src="https://gitcity.natrajx.in/api/svg?u=Piwriw"
+      src="https://gitcity.natrajx.in/api/svg?u=Piwriw&theme=aurora"
       width="100%"
-      alt="GitHub Contributions 3D City"
+      alt="GitHub Contributions 3D City - Aurora"
     />
   </a>
 </p>
