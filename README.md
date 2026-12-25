@@ -1,54 +1,79 @@
-
-<p align='center'>
-    <a href="https://github.com/Piwriw"><img src="/github-metrics.svg" alt="metrics"></a>
+ <p align="center">
+  <a href="https://github.com/Piwriw">
+    <img src="/github-metrics.svg" alt="GitHub Metrics" />
+  </a>
 </p>
 
+<h2 align="center">Hi there, I'm Joohwan 👋</h2>
 
+<p align="center">
+  <i>A romantic poet full of soul.</i>
+</p>
 
-
-### Hi there ，this is Piwriw👋
-- 🔭 I’m Joohwan who is a romantic poet full of soul ...
-- 🚩: 🇨🇳
-- 📫 Email:piwriw@163.com 
-- 💬 I’m currently working on && **I am looking for an exciting job in the Cloud Native field and Infra Sandbox.**
+- 🔭 I'm Joohwan, passionate about Cloud Native and Infrastructure Sandbox.
+- 🚩 🇨🇳
+- 💼 Looking for exciting opportunities in **Cloud Native & Infra Sandbox**.
+- 💬 Interested in:
   - Go
   - Cloud Native
   - Infra Sandbox
-- ⚡ More:[About me](https://mp.weixin.qq.com/s/pasMSjJHKlUGmAbiYufimw)
-- :black_nib:Blog:https://piwriw.github.io/
-- Award    
-    - <img width="25" height="25" src="https://kubeedge.io/img/avatar.png"> KubeEdge:Course Certification & Award of Excellence
- https://github.com/kubeedge/community/issues/141
+- 📫 Email: [piwriw@163.com](mailto:piwriw@163.com)
+- ⚡ More: [About Me](https://mp.weixin.qq.com/s/pasMSjJHKlUGmAbiYufimw)
+- 📝 Blog: [piwriw.github.io](https://piwriw.github.io/)
 
-<!-- ### Languages and Tools:
-<img src="https://s1.ax1x.com/2023/02/10/pShitW4.png" align="left" width="50px">
-<img src="https://s1.ax1x.com/2023/02/10/pShkdVx.jpg" align="left" width="50px">
-<img src="https://s1.ax1x.com/2023/02/10/pShkwa6.png" align="left" width="50px">
-<img src="https://s1.ax1x.com/2023/02/10/pShiYYF.jpg" align="left" width="50px"> -->
+---
 
-<br/>
-<br/>
-<br/>
+### 🛠️ Technologies
 
-<img src="https://github-contrib-stats.vercel.app/piwriw/contributed.svg" align="right"/>
-<br/>
-    
+<p>
+  <img src="https://skillicons.dev/icons?i=go,linux,docker,kubernetes,postgres,prometheus,grafana&theme=dark" />
+</p>
 
+**Currently Exploring**
+
+<p>
+  <img src="https://img.shields.io/badge/Firecracker-MicroVM-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/E2B-Sandbox-black?style=flat-square" />
+</p>
+
+---
+
+### 🏆 Awards
+
+- **KubeEdge — Course Certification & Award of Excellence**
+- [KubeEdge Community Recognition](https://github.com/kubeedge/community/issues/141)
+
+---
+
+### 🏙️ GitHub Contributions
+
+<p align="center">
+  <a href="https://gitcity.natrajx.in/Piwriw">
+    <img
+      src="https://gitcity.natrajx.in/api/svg?u=Piwriw"
+      width="100%"
+      alt="GitHub Contributions 3D City"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <i>Every commit builds a city. Every contribution shapes my universe.</i>
+</p>
+
+<p align="center">
+  <a href="https://gitcity.natrajx.in/Piwriw">
+    Explore My 3D City ↗
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Stay curious. Keep building.</i>
+</p>
 
 <!--
-**Piwriw/Piwriw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**Piwriw/Piwriw** is a special repository because its README.md
+appears on your GitHub profile.
 -->
-
-
-
